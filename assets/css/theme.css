@@ -1,0 +1,14 @@
+:root {
+  color-scheme: light;
+  --color-paper: #faf9f5;
+  --color-surface: #f1efe8;
+  --color-ink: #191918;
+  --color-muted: #686761;
+  --color-line: #dcdad2;
+  --color-strong-line: #aaa79e;
+  --color-focus: #8b523e;
+  --color-selection: #e5dccc;
+  --font-ui: 'Noto Sans KR', sans-serif;
+  --font-reading: 'Source Serif 4', 'Noto Serif KR', Georgia, serif;
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+}
