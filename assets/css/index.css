@@ -75,6 +75,9 @@ img { display: block; max-width: 100%; height: auto; }
 .entry-image { display: flex; align-items: center; justify-content: center; width: min(100%,360px); align-self: start; }
 .entry-image img { width: 100%; max-height: 100%; object-fit: contain; mix-blend-mode: multiply; transition: opacity 220ms ease; }
 .entry-image:hover img { opacity: .82; }
+.entry-image.shot { width: 100%; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--color-surface); }
+.entry-image.shot img { mix-blend-mode: normal; width: 100%; height: auto; max-height: none; border-radius: inherit; display: block; }
+.entry-image.shot:hover img { opacity: .92; }
 
 .background-grid { display: grid; gap: var(--space-4); }
 .education, .skills { display: grid; gap: var(--space-4); align-content: start; }
