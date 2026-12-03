@@ -12,6 +12,12 @@
   .entry-text-only { grid-template-columns: minmax(0,1fr); }
 }
 
+@media (min-width: 640px) and (max-width: 899px) {
+  .primary-nav { gap: 10px; }
+  .navigation { gap: 16px; }
+  .primary-nav a { font-size: 12px; }
+}
+
 @media (max-width: 639px) {
   .navigation { padding-bottom: 4px; }
   .primary-nav { grid-column: 1 / -1; grid-row: 2; display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 0 14px; width: 100%; }
@@ -29,7 +35,7 @@
 }
 
 @media (max-width: 350px) {
-  .primary-nav { display: grid; grid-template-columns: repeat(3,max-content); justify-content: space-between; column-gap: 0; }
+  .primary-nav { display: grid; grid-template-columns: repeat(4,max-content); justify-content: space-between; column-gap: 0; }
   .primary-nav a { font-size: 11px; }
   .profile h1 span { display: block; }
 }
