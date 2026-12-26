@@ -78,6 +78,8 @@ img { display: block; max-width: 100%; height: auto; }
 .entry-image.shot { width: 100%; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--color-surface); }
 .entry-image.shot img { mix-blend-mode: normal; width: 100%; height: auto; max-height: none; border-radius: inherit; display: block; }
 .entry-image.shot:hover img { opacity: .92; }
+.entry-image.badge { width: auto; justify-content: flex-start; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--color-surface); }
+.entry-image.badge img { width: 104px; height: auto; max-height: none; mix-blend-mode: normal; }
 
 .background-grid { display: grid; gap: var(--space-4); }
 .education, .skills { display: grid; gap: var(--space-4); align-content: start; }
