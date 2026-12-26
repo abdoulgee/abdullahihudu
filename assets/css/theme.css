@@ -1,21 +1,14 @@
 :root {
   color-scheme: light;
-  --color-paper: #f7f5ef;        /* warm paper */
-  --color-surface: #efece3;
-  --color-ink: #1b1a17;          /* near-black, warm */
-  --color-muted: #6b6960;
-  --color-line: #ded9cd;
-  --color-strong-line: #b6b1a4;
-  --color-accent: #b4431f;       /* ember / terracotta, used sparingly */
-  --color-accent-weak: #c9633f;
-  --color-focus: #b4431f;
-  --color-selection: #e8dcc8;
-
-  /* Type: a literary serif for voice, monospace for technical structure. */
-  --font-reading: 'Newsreader', 'Noto Serif KR', Georgia, serif;
-  --font-display: 'Newsreader', 'Noto Serif KR', Georgia, serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
-  --font-ui: var(--font-mono);
-
+  --color-paper: #faf9f5;
+  --color-surface: #f1efe8;
+  --color-ink: #191918;
+  --color-muted: #686761;
+  --color-line: #dcdad2;
+  --color-strong-line: #aaa79e;
+  --color-focus: #8b523e;
+  --color-selection: #e5dccc;
+  --font-ui: 'Noto Sans KR', sans-serif;
+  --font-reading: 'Source Serif 4', 'Noto Serif KR', Georgia, serif;
   --ease-out: cubic-bezier(.22, 1, .36, 1);
 }
