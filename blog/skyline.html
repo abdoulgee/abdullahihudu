@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <title>The most important page is the one users never see · Abdullahi Hudu</title>
+  <meta name="description" content="Skyline is a booking website. The public pages get the attention, but the admin side is where trust is kept or lost.">
+  <meta property="og:title" content="The most important page is the one users never see">
+  <meta property="og:description" content="Skyline is a booking website. The public pages get the attention, but the admin side is where trust is kept or lost.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/images/abdulgee-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/theme.css">
+  <link rel="stylesheet" href="../assets/css/index.css">
+  <link rel="stylesheet" href="../assets/css/blog.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container navigation">
+      <a class="wordmark" href="../index.html">Abdulgee</a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#certificates">Certificates</a>
+        <a href="index.html" aria-current="true">Blog</a>
+        <a href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main navigation">
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#projects">Projects</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#certificates">Certificates</a>
+          <a href="index.html" aria-current="true">Blog</a>
+          <a href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="container post">
+      <header class="post-header">
+        <a class="link" href="index.html">All posts</a>
+        <h1>The most important page is the one users never see</h1>
+        <p class="post-lead">Skyline is a booking website. The public pages get the attention, but the admin side is where trust is kept or lost.</p>
+        <p class="post-meta">Project: Skyline, 1 min read</p>
+      </header>
+      <div class="post-body">
+        <p>When you book something online, you see a nice page and a button. You do not see the person on the other side trying to keep everything in order.</p>
+        <p>Skyline is a website for booking talent for events and campaigns. Working on it made me pay attention to that second person.</p>
+        <h2>Two products in one</h2>
+        <p>Visitors can browse talent by category, request a booking or a campaign, keep a balance, and chat about the details.</p>
+        <p>Behind that is a full admin area: users, talent profiles, bookings, campaigns, deposits, messages and settings. If the admin side is confusing, customers feel it. Replies come late, statuses are wrong, and people start to worry.</p>
+        <h2>Who did what, and when</h2>
+        <p>Admins can change bookings and balances, which is a lot of power. So the system keeps an activity log of admin actions.</p>
+        <p>People sometimes see logging as a lack of trust. I see it the other way. If a customer asks “why did this change?”, a log lets you answer with facts, and it protects honest staff.</p>
+        <p>My security side and my developer side meet here. An audit log is a feature for the business, and evidence for an investigator.</p>
+        <h2>How it is built</h2>
+        <p>The front end is React with TypeScript. The server is Express with a PostgreSQL database, and chat runs over WebSockets so messages arrive without refreshing the page.</p>
+        <p>Sharing one set of types between the browser and the server helped a lot. When the shape of a booking changes, the code complains before a user does.</p>
+        <h2>What I would bring to your team</h2>
+        <p>I care about the internal tools as much as the public page. When the people running a service can see clearly and act quickly, customers notice, even if they never know why.</p>
+        <div class="links post-links"><a class="link" href="https://github.com/abdoulgee/skyline" target="_blank" rel="noopener noreferrer">View the code on GitHub</a></div>
+      </div>
+      <nav class="post-next" aria-label="Next post">
+        <p class="post-meta">Next post</p>
+        <a href="ethical-hacker.html">Learning to break things, so I can help protect them</a>
+      </nav>
+    </article>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Hiring for a SOC, security or developer role? I would like to hear from you</h2>
+        <a class="contact-email" href="mailto:abdullahihudu773@gmail.com">abdullahihudu773@gmail.com</a>
+        <div class="links">
+          <a class="link" href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener noreferrer">View resume</a>
+          <a class="link" href="https://github.com/abdoulgee" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Abdullahi Hudu</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script>
+    // Close the small-screen menu after a choice, an outside click, or Escape.
+    const menu = document.querySelector('.menu');
+    document.addEventListener('click', (event) => {
+      if (!menu.contains(event.target) || event.target.closest('.menu a')) menu.open = false;
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+  </script>
+</body>
+</html>

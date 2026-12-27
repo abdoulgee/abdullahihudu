@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <title>Building an app where strangers can trust each other · Abdullahi Hudu</title>
+  <meta name="description" content="A business pays someone they have never met to promote their brand. Shoutkite is about making both sides feel safe enough to say yes.">
+  <meta property="og:title" content="Building an app where strangers can trust each other">
+  <meta property="og:description" content="A business pays someone they have never met to promote their brand. Shoutkite is about making both sides feel safe enough to say yes.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/images/abdulgee-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/theme.css">
+  <link rel="stylesheet" href="../assets/css/index.css">
+  <link rel="stylesheet" href="../assets/css/blog.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container navigation">
+      <a class="wordmark" href="../index.html">Abdulgee</a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#certificates">Certificates</a>
+        <a href="index.html" aria-current="true">Blog</a>
+        <a href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main navigation">
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#projects">Projects</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#certificates">Certificates</a>
+          <a href="index.html" aria-current="true">Blog</a>
+          <a href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="container post">
+      <header class="post-header">
+        <a class="link" href="index.html">All posts</a>
+        <h1>Building an app where strangers can trust each other</h1>
+        <p class="post-lead">A business pays someone they have never met to promote their brand. Shoutkite is about making both sides feel safe enough to say yes.</p>
+        <p class="post-meta">Project: Shoutkite, 2 min read</p>
+      </header>
+      <div class="post-hero media-shot"><img src="../shoutkite.png" width="1906" height="926" alt="Shoutkite home page with the mobile app"></div>
+      <div class="post-body">
+        <p>Imagine you run a small shop. You find an influencer whose followers look like your customers. You are ready to pay.</p>
+        <p>Then the doubt arrives. Are the followers real? What if they take the money and never post?</p>
+        <p>The influencer has the same fear from the other side. What if I do the work and never get paid?</p>
+        <p>Shoutkite is a marketplace for businesses and influencers in Nigeria, and most of the work is about answering those two fears.</p>
+        <h2>Making trust visible</h2>
+        <p>Influencers connect their social account by logging in, or the team checks their profile and audience numbers by hand before the account is listed. A business is not asked to simply believe a number.</p>
+        <p>Payment is held while the work is being done. It is released 48 hours after the order is complete. If the business says nothing, the order completes 72 hours after the influencer shares proof, so silence cannot trap anyone’s money. If the influencer misses the deadline, the business can cancel for a full refund.</p>
+        <p>None of this is flashy, but it is the reason a stranger can press the pay button.</p>
+        <h2>What is under it</h2>
+        <p>The mobile app is built with Flutter. The backend is Python with FastAPI and PostgreSQL. There is also a React dashboard for the team that handles verifications, money, disputes and reports.</p>
+        <p>An Android test version can be downloaded from the website today. The App Store and Google Play releases are still to come.</p>
+        <h2>What it taught me</h2>
+        <p>Mobile users do not live on perfect internet. One recent fix was for connections that stall: the app now opens a fresh one, and the “Try again” button works when it should. It is a small thing until you are the person staring at a frozen screen.</p>
+        <h2>What I would bring to your team</h2>
+        <p>I can work across the whole product, from the phone screen to the database. And because I also study security, I keep asking the uncomfortable question early: how could someone abuse this?</p>
+        <div class="links post-links"><a class="link" href="https://shoutkite.com" target="_blank" rel="noopener noreferrer">Visit shoutkite.com</a></div>
+      </div>
+      <nav class="post-next" aria-label="Next post">
+        <p class="post-meta">Next post</p>
+        <a href="hypic-ai.html">Good support software should make people feel calmer</a>
+      </nav>
+    </article>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Hiring for a SOC, security or developer role? I would like to hear from you</h2>
+        <a class="contact-email" href="mailto:abdullahihudu773@gmail.com">abdullahihudu773@gmail.com</a>
+        <div class="links">
+          <a class="link" href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener noreferrer">View resume</a>
+          <a class="link" href="https://github.com/abdoulgee" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Abdullahi Hudu</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script>
+    // Close the small-screen menu after a choice, an outside click, or Escape.
+    const menu = document.querySelector('.menu');
+    document.addEventListener('click', (event) => {
+      if (!menu.contains(event.target) || event.target.closest('.menu a')) menu.open = false;
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <title>A study assistant that admits when it is not sure · Abdullahi Hudu</title>
+  <meta name="description" content="Students ask questions late at night when nobody is around to answer. I built MAUBot for that moment.">
+  <meta property="og:title" content="A study assistant that admits when it is not sure">
+  <meta property="og:description" content="Students ask questions late at night when nobody is around to answer. I built MAUBot for that moment.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/images/abdulgee-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/theme.css">
+  <link rel="stylesheet" href="../assets/css/index.css">
+  <link rel="stylesheet" href="../assets/css/blog.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container navigation">
+      <a class="wordmark" href="../index.html">Abdulgee</a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#certificates">Certificates</a>
+        <a href="index.html" aria-current="true">Blog</a>
+        <a href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main navigation">
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#projects">Projects</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#certificates">Certificates</a>
+          <a href="index.html" aria-current="true">Blog</a>
+          <a href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="container post">
+      <header class="post-header">
+        <a class="link" href="index.html">All posts</a>
+        <h1>A study assistant that admits when it is not sure</h1>
+        <p class="post-lead">Students ask questions late at night when nobody is around to answer. I built MAUBot for that moment.</p>
+        <p class="post-meta">Project: MAUBot, 1 min read</p>
+      </header>
+      <div class="post-hero media-shot"><img src="../maubot.png" width="1765" height="925" alt="MAUBot chat interface"></div>
+      <div class="post-body">
+        <p>You are revising the night before a test. One topic refuses to make sense. Your friends are asleep, and asking the lecturer feels like admitting you were not listening.</p>
+        <p>I am a student too, so I know who I built MAUBot for. It was my final project during my industrial training at the NITDA office in Gombe.</p>
+        <h2>Help, not shortcuts</h2>
+        <p>It would have been easy to build something that just hands out answers. But an answer you do not understand is no use in the exam hall.</p>
+        <p>MAUBot is told to explain step by step, to use examples, and to say when it is uncertain. If a student brings graded work, it explains the method and helps them write their own answer.</p>
+        <p>It also does not pretend to know your timetable, your grades or your school’s rules.</p>
+        <h2>Keeping it small on purpose</h2>
+        <p>There is no account to create and no database. Type a name and start. Conversations stay in your own browser. Your messages do go to the DeepSeek API to get an answer, so it is still best not to share anything private.</p>
+        <p>Fewer things stored means fewer things that can leak.</p>
+        <h2>The security part</h2>
+        <p>AI features run on a secret key, and a leaked key can cost real money. A common mistake is to leave it inside the web page where anyone can read it. In MAUBot the key stays on the server and the browser never sees it.</p>
+        <p>There is also a limit on how fast messages can be sent, checks on what comes in, and strict rules about what the page may load.</p>
+        <h2>What I would bring to your team</h2>
+        <p>I start with the person and what they are feeling when they open the app. Then I keep the design as simple as the problem allows, with security in it from the start.</p>
+        <div class="links post-links"><a class="link" href="https://maubot.vercel.app" target="_blank" rel="noopener noreferrer">Try MAUBot</a><a class="link" href="https://github.com/abdoulgee/maubot" target="_blank" rel="noopener noreferrer">View the code on GitHub</a></div>
+      </div>
+      <nav class="post-next" aria-label="Next post">
+        <p class="post-meta">Next post</p>
+        <a href="skyline.html">The most important page is the one users never see</a>
+      </nav>
+    </article>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Hiring for a SOC, security or developer role? I would like to hear from you</h2>
+        <a class="contact-email" href="mailto:abdullahihudu773@gmail.com">abdullahihudu773@gmail.com</a>
+        <div class="links">
+          <a class="link" href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener noreferrer">View resume</a>
+          <a class="link" href="https://github.com/abdoulgee" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Abdullahi Hudu</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script>
+    // Close the small-screen menu after a choice, an outside click, or Escape.
+    const menu = document.querySelector('.menu');
+    document.addEventListener('click', (event) => {
+      if (!menu.contains(event.target) || event.target.closest('.menu a')) menu.open = false;
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+  </script>
+</body>
+</html>

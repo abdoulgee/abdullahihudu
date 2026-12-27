@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <title>What I learned by watching one Linux machine closely · Abdullahi Hudu</title>
+  <meta name="description" content="Most attacks leave a trail. Mini-SIEM is how I learned to read it: real logs, clear rules, and alerts a tired analyst can still understand.">
+  <meta property="og:title" content="What I learned by watching one Linux machine closely">
+  <meta property="og:description" content="Most attacks leave a trail. Mini-SIEM is how I learned to read it: real logs, clear rules, and alerts a tired analyst can still understand.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/images/abdulgee-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/theme.css">
+  <link rel="stylesheet" href="../assets/css/index.css">
+  <link rel="stylesheet" href="../assets/css/blog.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container navigation">
+      <a class="wordmark" href="../index.html">Abdulgee</a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#certificates">Certificates</a>
+        <a href="index.html" aria-current="true">Blog</a>
+        <a href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main navigation">
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#projects">Projects</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#certificates">Certificates</a>
+          <a href="index.html" aria-current="true">Blog</a>
+          <a href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="container post">
+      <header class="post-header">
+        <a class="link" href="index.html">All posts</a>
+        <h1>What I learned by watching one Linux machine closely</h1>
+        <p class="post-lead">Most attacks leave a trail. Mini-SIEM is how I learned to read it: real logs, clear rules, and alerts a tired analyst can still understand.</p>
+        <p class="post-meta">Project: Mini-SIEM, 2 min read</p>
+      </header>
+      <div class="post-hero media-shot"><img src="../mini-siem.png" width="1440" height="1519" alt="Mini-SIEM overview with event activity and open alerts"></div>
+      <div class="post-body">
+        <p>Think about the last time you got too many notifications. After a while you stopped reading them.</p>
+        <p>The same thing happens to security analysts. A tool that shouts about everything teaches people to ignore it. That idea shaped most of the decisions in Mini-SIEM.</p>
+        <h2>What it does</h2>
+        <p>Mini-SIEM watches a Linux host. It reads the system journal, syslog and web server logs, and it opens decoy ports that nothing legitimate should ever touch. If something connects to one of those, it is worth a look.</p>
+        <p>Eleven detection rules run over those events. They cover brute force, port scans, web attack patterns, new accounts, new exposed services and more. The thresholds can all be tuned.</p>
+        <h2>The alert I care about most</h2>
+        <p>Five failed logins are common. Somebody forgot a password, or a bot is guessing.</p>
+        <p>But several failed logins followed by a successful one, from the same address, is a different story. It may mean the guess worked. Mini-SIEM marks that as critical, because the order of events matters more than the number of them.</p>
+        <h2>Respecting the analyst’s attention</h2>
+        <p>While an alert is open, new matching events are added to it as evidence. You get one alert with a full story, not forty alerts that say the same thing.</p>
+        <p>From there you can see which usernames were tried, which ports were touched, write notes, and block the address.</p>
+        <h2>Where it started</h2>
+        <p>I did not begin from an empty folder. The starting point was a small open project by <a href="https://github.com/Rahul-Cyberr/mini-siem" target="_blank" rel="noopener noreferrer">Rahul-Cyberr</a>, a Flask dashboard with simple brute-force detection. I rebuilt it around real log sources, with a new detection engine, active blocking, an investigation console and 24 tests.</p>
+        <p>Taking over existing code, understanding it and making it do much more is a normal part of the job, so I would rather say it plainly.</p>
+        <h2>What I would bring to your team</h2>
+        <p>I think about the person on the other side of the alert. What do they need to know first? What can wait? A good detection answers those questions before anyone asks.</p>
+        <div class="links post-links"><a class="link" href="https://github.com/abdoulgee/MINI-SIEM" target="_blank" rel="noopener noreferrer">View the code on GitHub</a></div>
+      </div>
+      <nav class="post-next" aria-label="Next post">
+        <p class="post-meta">Next post</p>
+        <a href="shoutkite.html">Building an app where strangers can trust each other</a>
+      </nav>
+    </article>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Hiring for a SOC, security or developer role? I would like to hear from you</h2>
+        <a class="contact-email" href="mailto:abdullahihudu773@gmail.com">abdullahihudu773@gmail.com</a>
+        <div class="links">
+          <a class="link" href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener noreferrer">View resume</a>
+          <a class="link" href="https://github.com/abdoulgee" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Abdullahi Hudu</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script>
+    // Close the small-screen menu after a choice, an outside click, or Escape.
+    const menu = document.querySelector('.menu');
+    document.addEventListener('click', (event) => {
+      if (!menu.contains(event.target) || event.target.closest('.menu a')) menu.open = false;
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+  </script>
+</body>
+</html>

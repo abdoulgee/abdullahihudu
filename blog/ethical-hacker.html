@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <title>Learning to break things, so I can help protect them · Abdullahi Hudu</title>
+  <meta name="description" content="Ethical hacking is not about looking clever. It is about finding the problem first, and explaining it in a way that gets it fixed.">
+  <meta property="og:title" content="Learning to break things, so I can help protect them">
+  <meta property="og:description" content="Ethical hacking is not about looking clever. It is about finding the problem first, and explaining it in a way that gets it fixed.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../assets/images/abdulgee-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/theme.css">
+  <link rel="stylesheet" href="../assets/css/index.css">
+  <link rel="stylesheet" href="../assets/css/blog.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container navigation">
+      <a class="wordmark" href="../index.html">Abdulgee</a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#certificates">Certificates</a>
+        <a href="index.html" aria-current="true">Blog</a>
+        <a href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main navigation">
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#projects">Projects</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#certificates">Certificates</a>
+          <a href="index.html" aria-current="true">Blog</a>
+          <a href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="container post">
+      <header class="post-header">
+        <a class="link" href="index.html">All posts</a>
+        <h1>Learning to break things, so I can help protect them</h1>
+        <p class="post-lead">Ethical hacking is not about looking clever. It is about finding the problem first, and explaining it in a way that gets it fixed.</p>
+        <p class="post-meta">Certificate: Ethical Hacker, 1 min read</p>
+      </header>
+      <div class="post-hero media-badge"><img src="../assets/certificates/ethical-hacker.png" width="600" height="600" alt="Ethical Hacker badge from Cisco Networking Academy"></div>
+      <div class="post-body">
+        <p>“Ethical hacker” sounds like a film title. The real work is quieter. You plan, you get permission, you test carefully, and then you write.</p>
+        <p>I completed the Ethical Hacker course from Cisco Networking Academy in December 2026.</p>
+        <h2>What it covered</h2>
+        <p>The course follows a test from start to finish: planning and paperwork, gathering information, scanning for weaknesses, social engineering, and attacks on networks, applications, cloud, mobile and IoT devices. It ends where a good test should end, with a report.</p>
+        <h2>The bug in my own form</h2>
+        <p>During my training at NITDA in Gombe, I built a small website and then attacked it. My own contact form accepted HTML tags. Someone could have used that to change what the page showed.</p>
+        <p>I had written that form. It looked fine to me. That is a good lesson in humility, and it is why testing matters: the person who builds something is often the last to see what is wrong with it.</p>
+        <p>I fixed it by checking and encoding the input, then wrote a report on what I found and how I fixed it.</p>
+        <h2>Permission comes first</h2>
+        <p>The skill is the same for an attacker and a tester. What separates them is permission, limits and honesty. I practise in labs and on platforms where testing is allowed. That rule does not bend because something looks interesting.</p>
+        <h2>Why this helps a SOC</h2>
+        <p>An analyst who has run a scan recognises one in the logs. When I see many ports touched in a short time, or strange symbols in a web request, I have an idea of what the person was trying to do and what they may try next.</p>
+        <h2>What I would bring to your team</h2>
+        <p>I can look at a system the way an attacker would, then explain the risk in plain words to the people who have to fix it.</p>
+        <div class="links post-links"><a class="link" href="../assets/certificates/cisco-ethical-hacker.pdf" target="_blank" rel="noopener noreferrer">View certificate</a></div>
+      </div>
+      <nav class="post-next" aria-label="Next post">
+        <p class="post-meta">Next post</p>
+        <a href="cyber-threat-management.html">You cannot fix everything, so what do you fix first?</a>
+      </nav>
+    </article>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Hiring for a SOC, security or developer role? I would like to hear from you</h2>
+        <a class="contact-email" href="mailto:abdullahihudu773@gmail.com">abdullahihudu773@gmail.com</a>
+        <div class="links">
+          <a class="link" href="../Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener noreferrer">View resume</a>
+          <a class="link" href="https://github.com/abdoulgee" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Abdullahi Hudu</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script>
+    // Close the small-screen menu after a choice, an outside click, or Escape.
+    const menu = document.querySelector('.menu');
+    document.addEventListener('click', (event) => {
+      if (!menu.contains(event.target) || event.target.closest('.menu a')) menu.open = false;
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+  </script>
+</body>
+</html>
