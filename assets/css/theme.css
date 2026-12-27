@@ -1,14 +1,28 @@
+@font-face {
+  font-family: 'Instrument Sans';
+  src: url('../fonts/instrument-sans-latin.woff2') format('woff2');
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
-  --color-paper: #faf9f5;
-  --color-surface: #f1efe8;
-  --color-ink: #191918;
-  --color-muted: #686761;
-  --color-line: #dcdad2;
-  --color-strong-line: #aaa79e;
-  --color-focus: #8b523e;
-  --color-selection: #e5dccc;
-  --font-ui: 'Noto Sans KR', sans-serif;
-  --font-reading: 'Source Serif 4', 'Noto Serif KR', Georgia, serif;
-  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  /* Neutrals are tinted from the backdrop of the portrait. */
+  --page: #ffffff;
+  --stone: #eae7e4;
+  --stone-light: #f5f3f1;
+  --ink: #1d1b1a;
+  --text: #55504d;
+  --muted: #716b67;
+  --line: #e2deda;
+  --line-strong: #b9b2ad;
+  --accent: #234a3c;
+  --accent-dark: #19382d;
+
+  --font: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif;
+  --radius-control: 8px;
+  --radius-image: 8px;
+  --radius-panel: 16px;
+  --ease: cubic-bezier(.22, 1, .36, 1);
 }

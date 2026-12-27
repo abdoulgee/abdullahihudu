@@ -1,18 +1,17 @@
-:root { color-scheme: light; --ink: #191918; --muted: #62615c; --line: #d8d6cf; --paper: #f4f2ec; --accent: #73513e; font-family: 'Noto Sans KR', Arial, sans-serif; }
+:root { font-family: var(--font); }
 * { box-sizing: border-box; }
-body { margin: 0; color: var(--ink); background: var(--paper); font-size: 10.5pt; line-height: 1.55; }
-a { color: inherit; text-decoration-color: #a9a59b; text-underline-offset: 2px; }
+body { margin: 0; color: var(--ink); background: var(--stone-light); font-size: 10.5pt; line-height: 1.55; }
+a { color: inherit; text-decoration-color: var(--line-strong); text-underline-offset: 2px; }
 .resume-actions { display: flex; align-items: center; justify-content: space-between; width: min(210mm, calc(100% - 32px)); margin: 20px auto 12px; font-size: 10pt; }
-.resume-actions button { border: 1px solid var(--ink); padding: 9px 14px; background: var(--ink); color: white; font: inherit; cursor: pointer; }
-.resume { width: min(210mm, calc(100% - 32px)); min-height: 297mm; margin: 0 auto 24px; padding: 17mm 19mm; background: white; box-shadow: 0 8px 32px #19191814; }
-.resume-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; padding-bottom: 17px; border-bottom: 2px solid var(--ink); }
-.eyebrow { color: var(--accent); font-size: 8pt; font-weight: 700; letter-spacing: .18em; }
-h1 { margin: 3px 0 1px; font-size: 28pt; line-height: 1.2; letter-spacing: -.055em; }
+.resume-actions button { border: 1px solid var(--accent); border-radius: var(--radius-control); padding: 8px 16px; background: var(--accent); color: white; font: inherit; cursor: pointer; }
+.resume { width: min(210mm, calc(100% - 32px)); min-height: 297mm; margin: 0 auto 24px; padding: 17mm 19mm; background: white; border: 1px solid var(--line); }
+.resume-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; padding-bottom: 17px; border-bottom: 1px solid var(--line-strong); }
+h1 { margin: 3px 0 1px; font-size: 28pt; line-height: 1.2; font-weight: 500; letter-spacing: -.02em; }
 .role { color: var(--muted); font-size: 10pt; }
 address { color: var(--muted); font-size: 8.5pt; font-style: normal; text-align: right; line-height: 1.7; }
 section { margin-top: 14px; }
-h2 { margin: 0 0 6px; padding-bottom: 4px; border-bottom: 1px solid var(--line); font-size: 10pt; letter-spacing: .12em; text-transform: uppercase; }
-h3 { margin: 0; font-size: 10.5pt; }
+h2 { margin: 0 0 6px; padding-bottom: 4px; border-bottom: 1px solid var(--line); font-size: 12pt; font-weight: 600; }
+h3 { margin: 0; font-weight: 600; font-size: 10.5pt; }
 p { margin: 0; }
 .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 22px; margin: 0; }
 .skills div { display: grid; grid-template-columns: 105px 1fr; gap: 6px; }
@@ -36,7 +35,7 @@ footer { margin-top: 15px; padding-top: 8px; border-top: 1px solid var(--line); 
 @media print {
   body { background: white; font-size: 9pt; line-height: 1.4; }
   .resume-actions { display: none; }
-  .resume { width: 210mm; min-height: 297mm; margin: 0; padding: 10mm 15mm; box-shadow: none; }
+  .resume { width: 210mm; min-height: 297mm; margin: 0; padding: 10mm 15mm; border: 0; }
   section { margin-top: 7px; }
   .project { margin-top: 3px; }
   .skills { gap: 3px 14px; }

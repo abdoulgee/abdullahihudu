@@ -4,19 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#faf9f5">
+  <meta name="theme-color" content="#ffffff">
   <title>Abdullahi Hudu · Abdulgee</title>
   <meta name="description" content="Abdullahi Hudu (Abdulgee), Python and full-stack developer, SOC analyst, and security researcher in Maiduguri, Nigeria.">
   <meta property="og:title" content="Abdullahi Hudu · Abdulgee">
   <meta property="og:description" content="Python development, full-stack applications, automation, and cybersecurity.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/images/abdulgee-mark.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Noto+Serif+KR:wght@400;500&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&amp;display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/theme.css">
   <link rel="stylesheet" href="assets/css/index.css">
-  <link rel="stylesheet" href="assets/css/portfolio.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -32,283 +29,292 @@
         <a href="Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener">Resume</a>
         <a href="#contact">Contact</a>
       </nav>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#background">Background</a>
+          <a href="#certificates">Certificates</a>
+          <a href="Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </details>
     </div>
   </header>
 
-  <main id="main" class="container">
-    <section class="profile" aria-labelledby="profile-title">
-      <div class="profile-copy">
-        <h1 id="profile-title"><span>Abdullahi</span> <span>Hudu</span></h1>
-        <p class="profile-name">Abdulgee</p>
+  <main id="main">
+    <section class="container profile" aria-labelledby="profile-title">
+      <div>
+        <h1 id="profile-title">Abdullahi Hudu</h1>
+        <p class="profile-lead">Python and full-stack developer, SOC analyst, and security researcher</p>
         <p class="profile-affiliation">Final-year B.Sc. Information Technology student<br>Modibbo Adama University</p>
-        <p class="profile-field">Python developer · Full-stack developer · SOC analyst · Security researcher</p>
+        <div class="actions">
+          <a class="button button-primary" href="Abdullahi-Hudu-Resume.pdf" target="_blank" rel="noopener">View resume</a>
+          <a class="button" href="#projects">See projects</a>
+        </div>
       </div>
       <img class="portrait" src="me.png" width="700" height="1150" alt="Portrait of Abdullahi Hudu" fetchpriority="high">
     </section>
 
-    <section id="about" class="section" aria-labelledby="about-title">
-      <h2 id="about-title">About</h2>
-      <div class="entries">
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <p class="entry-description">I develop websites and apps with Python on the backend, and build automation scripts. My security work includes SOC analysis, security research, and hands-on penetration testing.</p>
-            <ul class="entry-facts">
-              <li>Based in Maiduguri, Borno State, Nigeria</li>
-              <li>Final-year Information Technology student at Modibbo Adama University</li>
-              <li>I have also built larger, more complex automation projects privately, so I can’t share their details here.</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects" class="section" aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects</h2>
-      <div class="entries">
-        <article class="entry">
-          <div class="entry-body">
-            <h3>HYPIC AI</h3>
-            <p class="entry-description">An AI-native customer support platform with a live agent inbox, a knowledge-grounded AI assistant, tickets, analytics, and smart human handoff in one workspace.</p>
-            <ul class="entry-facts"><li>Next.js · React · TypeScript · Express · Socket.IO · Prisma</li></ul>
-            <div class="entry-links"><a href="https://github.com/abdoulgee/Hypic-AI" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="entry-media"><span class="entry-image shot"><img src="hypic-ai.png" width="2880" height="2364" alt="HYPIC AI customer support platform preview" loading="lazy"></span></div>
-        </article>
-        <article class="entry">
-          <div class="entry-body">
-            <h3>Mini-SIEM</h3>
-            <p class="entry-description">A real security monitoring (SIEM) console for Linux hosts. It collects logs from the journal, syslog, and decoy sensors, detects attacks with tunable rules, and blocks sources at the app or firewall level.</p>
-            <ul class="entry-facts"><li>Python · Flask · SQLite</li></ul>
-            <div class="entry-links"><a href="https://github.com/abdoulgee/MINI-SIEM" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="entry-media"><span class="entry-image shot"><img src="mini-siem.png" width="1440" height="1519" alt="Mini-SIEM security console preview" loading="lazy"></span></div>
-        </article>
-        <article class="entry">
-          <div class="entry-body">
-            <h3>YumGo</h3>
-            <p class="entry-description">An escrow platform in active development, with a Python backend for accounts, escrow workflows, payments, and real-time communication.</p>
-            <ul class="entry-facts"><li>Python · FastAPI · SQLAlchemy</li></ul>
-          </div>
-          <div class="entry-media"><span class="entry-image shot"><img src="yumgo.png" width="1903" height="902" alt="YumGo escrow platform preview" loading="lazy"></span></div>
-        </article>
-        <article class="entry">
-          <div class="entry-body">
-            <h3>MAUBot</h3>
-            <p class="entry-description">A student-focused AI assistant with a responsive chat interface, server-side API integration, conversation history, and basic security controls.</p>
-            <ul class="entry-facts"><li>JavaScript · Node.js · Express · DeepSeek API</li></ul>
-            <div class="entry-links"><a href="https://maubot.vercel.app" target="_blank" rel="noopener noreferrer">Live project <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="entry-media"><span class="entry-image shot"><img src="maubot.png" width="1765" height="925" alt="MAUBot AI assistant preview" loading="lazy"></span></div>
-        </article>
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>Skyline</h3>
-            <p class="entry-description">A celebrity booking website connecting talent with people and organizations looking to book them.</p>
-            <ul class="entry-facts"><li>TypeScript · React</li></ul>
-            <div class="entry-links"><a href="https://skyline-steel.vercel.app" target="_blank" rel="noopener noreferrer">Live project <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </article>
-        <article class="entry">
-          <div class="entry-body">
-            <h3>Shoutkite</h3>
-            <p class="entry-description">An influencer marketplace that connects businesses with influencers offering promotional services, with marketplace features and backend API development.</p>
-            <ul class="entry-facts"><li>Mobile (Android &amp; iOS) · Marketplace · Backend API</li></ul>
-            <div class="entry-links"><a href="https://shoutkite.com" target="_blank" rel="noopener noreferrer">shoutkite.com <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="entry-media"><span class="entry-image shot"><img src="shoutkite.png" width="1906" height="926" alt="Shoutkite influencer marketplace preview" loading="lazy"></span></div>
-        </article>
-      </div>
-    </section>
-
-    <section id="experience" class="section" aria-labelledby="experience-title">
-      <h2 id="experience-title">Experience</h2>
-      <div class="entries">
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>Information Security Intern</h3>
-            <p class="entry-description">IntouchCX · India</p>
-            <ul class="entry-facts"><li>2026 · 5 months</li></ul>
-          </div>
-        </article>
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>Information Technology Analyst Intern</h3>
-            <p class="entry-description">NITDA Zonal Office · Gombe</p>
-            <ul class="entry-facts"><li>September 2025 – November 2026</li></ul>
-          </div>
-        </article>
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>Full-Stack Developer</h3>
-            <p class="entry-description">GWC Goldstar</p>
-            <ul class="entry-facts"><li>2024 – 2025</li></ul>
-          </div>
-        </article>
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>Junior Software Engineer</h3>
-            <p class="entry-description">Modibbo Adama University · ICT Center</p>
-            <p class="entry-description">Contributed to the development of voting software for the university.</p>
-          </div>
-        </article>
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>Backend Developer Intern</h3>
-            <p class="entry-description">Aptech</p>
-            <ul class="entry-facts"><li>2021 · 4 months</li></ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="background" class="section" aria-labelledby="background-title">
-      <h2 id="background-title">Background</h2>
-      <div class="background-grid">
-        <div class="education">
-          <div>
-            <p class="detail-label">Education</p>
-            <h3>Modibbo Adama University</h3>
-            <p class="detail-text">B.Sc. Information Technology<br>Final year</p>
-          </div>
-          <div>
-            <p class="detail-label">Location</p>
-            <h3>Maiduguri, Borno State</h3>
-            <p class="detail-text">Nigeria</p>
-          </div>
+    <div class="container">
+      <section id="about" class="section split" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <div>
+          <p class="statement">I develop websites and apps with Python on the backend, and build automation scripts. My security work includes SOC analysis, security research, and hands-on penetration testing.</p>
+          <p class="note">I have also built larger, more complex automation projects privately, so I can’t share their details here.</p>
         </div>
-        <dl class="skills">
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <div class="featured">
+          <article class="project">
+            <div class="shot"><img src="hypic-ai.png" width="2880" height="2364" alt="HYPIC AI overview dashboard with conversation volume and recent conversations" loading="lazy"></div>
+            <div>
+              <h3>HYPIC AI</h3>
+              <p class="project-description">An AI-native customer support platform with a live agent inbox, a knowledge-grounded AI assistant, tickets, analytics, and human handoff in one workspace.</p>
+              <p class="stack">Next.js, React, TypeScript, Express, Socket.IO, Prisma</p>
+              <div class="links"><a class="link" href="https://github.com/abdoulgee/Hypic-AI" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub: HYPIC AI">View on GitHub</a></div>
+            </div>
+          </article>
+          <article class="project">
+            <div class="shot"><img src="mini-siem.png" width="1440" height="1519" alt="Mini-SIEM console showing event activity, open alerts, and top source IPs" loading="lazy"></div>
+            <div>
+              <h3>Mini-SIEM</h3>
+              <p class="project-description">A security monitoring (SIEM) console for Linux hosts. It collects logs from the journal, syslog, and decoy sensors, detects attacks with tunable rules, and blocks sources at the app or firewall level.</p>
+              <p class="stack">Python, Flask, SQLite</p>
+              <div class="links"><a class="link" href="https://github.com/abdoulgee/MINI-SIEM" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub: Mini-SIEM">View on GitHub</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="more">
+          <article class="project">
+            <div class="shot"><img src="yumgo.png" width="1903" height="902" alt="YumGo escrow platform home page" loading="lazy"></div>
+            <div>
+              <h3>YumGo</h3>
+              <p class="project-description">An escrow platform in active development, with a Python backend for accounts, escrow workflows, payments, and real-time communication.</p>
+              <p class="stack">Python, FastAPI, SQLAlchemy</p>
+            </div>
+          </article>
+          <article class="project">
+            <div class="shot"><img src="maubot.png" width="1765" height="925" alt="MAUBot chat interface" loading="lazy"></div>
+            <div>
+              <h3>MAUBot</h3>
+              <p class="project-description">A student-focused AI assistant with a responsive chat interface, server-side API integration, conversation history, and basic security controls.</p>
+              <p class="stack">JavaScript, Node.js, Express, DeepSeek API</p>
+              <div class="links"><a class="link" href="https://maubot.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Visit site: MAUBot">Visit site</a></div>
+            </div>
+          </article>
+          <article class="project">
+            <div class="shot"><img src="shoutkite.png" width="1906" height="926" alt="Shoutkite influencer marketplace home page" loading="lazy"></div>
+            <div>
+              <h3>Shoutkite</h3>
+              <p class="project-description">An influencer marketplace that connects businesses with influencers offering promotional services, with marketplace features and backend API development.</p>
+              <p class="stack">Android and iOS, marketplace, backend API</p>
+              <div class="links"><a class="link" href="https://shoutkite.com" target="_blank" rel="noopener noreferrer">shoutkite.com</a></div>
+            </div>
+          </article>
+        </div>
+        <article class="project project-row">
+          <h3>Skyline</h3>
+          <div>
+            <p class="project-description">A celebrity booking website connecting talent with people and organizations looking to book them.</p>
+            <p class="stack">TypeScript, React</p>
+            <div class="links"><a class="link" href="https://skyline-steel.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Visit site: Skyline">Visit site</a></div>
+          </div>
+        </article>
+      </section>
+
+      <section id="experience" class="section split" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <ul class="records">
+          <li>
+            <div>
+              <h3>Information Security Intern</h3>
+              <p>IntouchCX, India</p>
+            </div>
+            <p class="meta">2026, 5 months</p>
+          </li>
+          <li>
+            <div>
+              <h3>Information Technology Analyst Intern</h3>
+              <p>NITDA Zonal Office, Gombe</p>
+            </div>
+            <p class="meta">September 2025 – November 2026</p>
+          </li>
+          <li>
+            <div>
+              <h3>Full-Stack Developer</h3>
+              <p>GWC Goldstar</p>
+            </div>
+            <p class="meta">2024 – 2025</p>
+          </li>
+          <li>
+            <div>
+              <h3>Junior Software Engineer</h3>
+              <p>Modibbo Adama University, ICT Center</p>
+              <p>Contributed to the development of voting software for the university.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Backend Developer Intern</h3>
+              <p>Aptech</p>
+            </div>
+            <p class="meta">2021, 4 months</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="background" class="section split" aria-labelledby="background-title">
+        <h2 id="background-title">Background</h2>
+        <dl class="facts">
+          <div><dt>Education</dt><dd>B.Sc. Information Technology, final year<br>Modibbo Adama University</dd></div>
+          <div><dt>Location</dt><dd>Maiduguri, Borno State<br>Nigeria</dd></div>
           <div><dt>Development</dt><dd>Python backend development, full-stack websites and apps</dd></div>
           <div><dt>Automation</dt><dd>Automation scripts and application workflows</dd></div>
           <div><dt>Cybersecurity</dt><dd>SOC analysis, security research, hands-on penetration testing</dd></div>
         </dl>
-      </div>
-    </section>
+      </section>
 
-    <section id="certificates" class="section" aria-labelledby="certificates-title">
-      <h2 id="certificates-title">Certificates</h2>
-      <div class="entries">
-        <article class="entry">
-          <div class="entry-body">
+      <section id="certificates" class="section" aria-labelledby="certificates-title">
+        <h2 id="certificates-title">Certificates</h2>
+        <ul class="badges">
+          <li>
+            <div class="badge"><img src="assets/certificates/ethical-hacker.png" width="600" height="600" alt="Ethical Hacker badge" loading="lazy"></div>
             <h3>Ethical Hacker</h3>
-            <p class="entry-description">Cisco Networking Academy · December 2026</p>
-            <div class="entry-links"><a href="assets/certificates/cisco-ethical-hacker.pdf" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="entry-media"><span class="entry-image badge"><img src="assets/certificates/ethical-hacker.png" width="600" height="600" alt="Ethical Hacker badge — Cisco Networking Academy" loading="lazy"></span></div>
-        </article>
-        <article class="entry">
-          <div class="entry-body">
+            <p>Cisco Networking Academy<br>December 2026</p>
+            <div class="links"><a class="link" href="assets/certificates/cisco-ethical-hacker.pdf" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Ethical Hacker">View certificate</a></div>
+          </li>
+          <li>
+            <div class="badge"><img src="assets/certificates/cyber-threat-management.png" width="150" height="150" alt="Cyber Threat Management badge" loading="lazy"></div>
             <h3>Cyber Threat Management</h3>
-            <p class="entry-description">Cisco Networking Academy · December 2026</p>
-            <div class="entry-links"><a href="assets/certificates/cisco-cyber-threat-management.pdf" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="entry-media"><span class="entry-image badge"><img src="assets/certificates/cyber-threat-management.png" width="150" height="150" alt="Cyber Threat Management badge — Cisco Networking Academy" loading="lazy"></span></div>
-        </article>
-        <article class="entry">
-          <div class="entry-body">
+            <p>Cisco Networking Academy<br>December 2026</p>
+            <div class="links"><a class="link" href="assets/certificates/cisco-cyber-threat-management.pdf" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Cyber Threat Management">View certificate</a></div>
+          </li>
+          <li>
+            <div class="badge"><img src="assets/certificates/endpoint-security.png" width="204" height="204" alt="Endpoint Security badge" loading="lazy"></div>
             <h3>Endpoint Security</h3>
-            <p class="entry-description">Cisco Networking Academy · December 2026</p>
-            <div class="entry-links"><a href="assets/certificates/cisco-endpoint-security.pdf" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="entry-media"><span class="entry-image badge"><img src="assets/certificates/endpoint-security.png" width="204" height="204" alt="Endpoint Security badge — Cisco Networking Academy" loading="lazy"></span></div>
-        </article>
-        <article class="entry">
-          <div class="entry-body">
+            <p>Cisco Networking Academy<br>December 2026</p>
+            <div class="links"><a class="link" href="assets/certificates/cisco-endpoint-security.pdf" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Endpoint Security">View certificate</a></div>
+          </li>
+          <li>
+            <div class="badge"><img src="assets/certificates/api-security-fundamentals.png" width="800" height="800" alt="API Security Fundamentals ’25 badge" loading="lazy"></div>
             <h3>API Security Fundamentals ’25</h3>
-            <p class="entry-description">APIsec University · December 2026 · 2 hours</p>
-            <div class="entry-links"><a href="assets/certificates/apisec-api-security-fundamentals.pdf" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a><a href="https://www.credly.com/badges/d78e0ca0-b3be-483c-90b4-f666ece9b17e" target="_blank" rel="noopener noreferrer">Verify <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="entry-media"><span class="entry-image badge"><img src="assets/certificates/api-security-fundamentals.png" width="800" height="800" alt="API Security Fundamentals ’25 badge — APISEC University" loading="lazy"></span></div>
-        </article>
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>Scientific Computing with Python</h3>
-            <p class="entry-description">freeCodeCamp Developer Certification · September 2025 · approx. 300 hours</p>
-            <div class="entry-links"><a href="assets/certificates/scientific-computing-with-python.png" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a><a href="https://freecodecamp.org/certification/abdulgee/scientific-computing-with-python-v7" target="_blank" rel="noopener noreferrer">Verify <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </article>
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>API Pentesting for CEH</h3>
-            <p class="entry-description">Alison · August 2026</p>
-            <div class="entry-links"><a href="assets/certificates/api-pentesting-ceh.pdf" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a><a href="https://alison.com/verify/e461db00cc" target="_blank" rel="noopener noreferrer">Verify <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </article>
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>Introduction to Certified Information Security Manager (CISM)</h3>
-            <p class="entry-description">Alison · July 2026</p>
-            <div class="entry-links"><a href="assets/certificates/introduction-to-cism.pdf" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a><a href="https://alison.com/verify/8426584858" target="_blank" rel="noopener noreferrer">Verify <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </article>
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>ISO 27001 — Information Security Management Systems</h3>
-            <p class="entry-description">Alison · August 2026</p>
-            <div class="entry-links"><a href="assets/certificates/iso-27001-information-security-management.pdf" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a><a href="https://alison.com/verify/80fc843e83" target="_blank" rel="noopener noreferrer">Verify <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </article>
-      </div>
-    </section>
+            <p>APIsec University<br>December 2026, 2 hours</p>
+            <div class="links"><a class="link" href="assets/certificates/apisec-api-security-fundamentals.pdf" target="_blank" rel="noopener noreferrer" aria-label="View certificate: API Security Fundamentals ’25">View certificate</a><a class="link" href="https://www.credly.com/badges/d78e0ca0-b3be-483c-90b4-f666ece9b17e" target="_blank" rel="noopener noreferrer" aria-label="Verify: API Security Fundamentals ’25">Verify</a></div>
+          </li>
+        </ul>
+        <ul class="records">
+          <li>
+            <div>
+              <h3>Scientific Computing with Python</h3>
+              <p>freeCodeCamp Developer Certification, September 2025, approx. 300 hours</p>
+            </div>
+            <div class="links"><a class="link" href="assets/certificates/scientific-computing-with-python.png" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Scientific Computing with Python">View certificate</a><a class="link" href="https://freecodecamp.org/certification/abdulgee/scientific-computing-with-python-v7" target="_blank" rel="noopener noreferrer" aria-label="Verify: Scientific Computing with Python">Verify</a></div>
+          </li>
+          <li>
+            <div>
+              <h3>API Pentesting for CEH</h3>
+              <p>Alison, August 2026</p>
+            </div>
+            <div class="links"><a class="link" href="assets/certificates/api-pentesting-ceh.pdf" target="_blank" rel="noopener noreferrer" aria-label="View certificate: API Pentesting for CEH">View certificate</a><a class="link" href="https://alison.com/verify/e461db00cc" target="_blank" rel="noopener noreferrer" aria-label="Verify: API Pentesting for CEH">Verify</a></div>
+          </li>
+          <li>
+            <div>
+              <h3>Introduction to Certified Information Security Manager (CISM)</h3>
+              <p>Alison, July 2026</p>
+            </div>
+            <div class="links"><a class="link" href="assets/certificates/introduction-to-cism.pdf" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Introduction to Certified Information Security Manager (CISM)">View certificate</a><a class="link" href="https://alison.com/verify/8426584858" target="_blank" rel="noopener noreferrer" aria-label="Verify: Introduction to Certified Information Security Manager (CISM)">Verify</a></div>
+          </li>
+          <li>
+            <div>
+              <h3>ISO 27001: Information Security Management Systems</h3>
+              <p>Alison, August 2026</p>
+            </div>
+            <div class="links"><a class="link" href="assets/certificates/iso-27001-information-security-management.pdf" target="_blank" rel="noopener noreferrer" aria-label="View certificate: ISO 27001: Information Security Management Systems">View certificate</a><a class="link" href="https://alison.com/verify/80fc843e83" target="_blank" rel="noopener noreferrer" aria-label="Verify: ISO 27001: Information Security Management Systems">Verify</a></div>
+          </li>
+        </ul>
+      </section>
 
-    <section id="simulations" class="section" aria-labelledby="simulations-title">
-      <h2 id="simulations-title">Job simulations</h2>
-      <div class="entries">
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>Deloitte — Cyber Job Simulation</h3>
-            <p class="entry-description">Forage · December 2026</p>
-            <ul class="entry-facts"><li>Hands-on cyber security tasks</li></ul>
-            <div class="entry-links"><a href="assets/certificates/forage-deloitte-cyber.pdf" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </article>
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>Mastercard — Cybersecurity Job Simulation</h3>
-            <p class="entry-description">Forage · December 2026</p>
-            <ul class="entry-facts"><li>Designed and interpreted a phishing email simulation</li></ul>
-            <div class="entry-links"><a href="assets/certificates/forage-mastercard-cybersecurity.pdf" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </article>
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>Tata — Cybersecurity Analyst Job Simulation</h3>
-            <p class="entry-description">Forage · December 2026</p>
-            <ul class="entry-facts"><li>Identity and access management (IAM) strategy and solutions</li></ul>
-            <div class="entry-links"><a href="assets/certificates/forage-tata-cybersecurity-analyst.pdf" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </article>
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>Walmart Global Tech — Advanced Software Engineering Job Simulation</h3>
-            <p class="entry-description">Forage · December 2026</p>
-            <ul class="entry-facts"><li>Data structures, software architecture, and relational database design</li></ul>
-            <div class="entry-links"><a href="assets/certificates/forage-walmart-advanced-software-engineering.pdf" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </article>
-        <article class="entry entry-text-only">
-          <div class="entry-body">
-            <h3>Datacom — Cyber Security Operations Job Simulation</h3>
-            <p class="entry-description">Forage · December 2026</p>
-            <ul class="entry-facts"><li>Cybersecurity risk assessment</li></ul>
-            <div class="entry-links"><a href="assets/certificates/forage-datacom-cyber-security-operations.pdf" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </article>
-      </div>
-    </section>
+      <section id="simulations" class="section split" aria-labelledby="simulations-title">
+        <div>
+          <h2 id="simulations-title">Job simulations</h2>
+          <p class="note">Completed on Forage, December 2026</p>
+        </div>
+        <ul class="records">
+          <li>
+            <div>
+              <h3>Deloitte, Cyber</h3>
+              <p>Hands-on cyber security tasks</p>
+            </div>
+            <div class="links"><a class="link" href="assets/certificates/forage-deloitte-cyber.pdf" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Deloitte, Cyber">View certificate</a></div>
+          </li>
+          <li>
+            <div>
+              <h3>Mastercard, Cybersecurity</h3>
+              <p>Designed and interpreted a phishing email simulation</p>
+            </div>
+            <div class="links"><a class="link" href="assets/certificates/forage-mastercard-cybersecurity.pdf" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Mastercard, Cybersecurity">View certificate</a></div>
+          </li>
+          <li>
+            <div>
+              <h3>Tata, Cybersecurity Analyst</h3>
+              <p>Identity and access management (IAM) strategy and solutions</p>
+            </div>
+            <div class="links"><a class="link" href="assets/certificates/forage-tata-cybersecurity-analyst.pdf" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Tata, Cybersecurity Analyst">View certificate</a></div>
+          </li>
+          <li>
+            <div>
+              <h3>Walmart Global Tech, Advanced Software Engineering</h3>
+              <p>Data structures, software architecture, and relational database design</p>
+            </div>
+            <div class="links"><a class="link" href="assets/certificates/forage-walmart-advanced-software-engineering.pdf" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Walmart Global Tech, Advanced Software Engineering">View certificate</a></div>
+          </li>
+          <li>
+            <div>
+              <h3>Datacom, Cyber Security Operations</h3>
+              <p>Cybersecurity risk assessment</p>
+            </div>
+            <div class="links"><a class="link" href="assets/certificates/forage-datacom-cyber-security-operations.pdf" target="_blank" rel="noopener noreferrer" aria-label="View certificate: Datacom, Cyber Security Operations">View certificate</a></div>
+          </li>
+        </ul>
+      </section>
+    </div>
 
-    <section id="contact" class="section" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <div class="contact-links">
-        <a href="mailto:abdullahihudu773@gmail.com">abdullahihudu773@gmail.com</a>
-        <a href="tel:+2348131116661">+234 813 111 6661</a>
-        <a href="https://github.com/abdoulgee" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Contact</h2>
+        <a class="contact-email" href="mailto:abdullahihudu773@gmail.com">abdullahihudu773@gmail.com</a>
+        <div class="links">
+          <a class="link" href="tel:+2348131116661">+234 813 111 6661</a>
+          <a class="link" href="https://github.com/abdoulgee" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>© 2026 Abdullahi Hudu · Abdulgee</p>
-    <a href="#top">Back to top</a>
+    <div class="container">
+      <p>© 2026 Abdullahi Hudu</p>
+      <a href="#top">Back to top</a>
+    </div>
   </footer>
+
+  <script>
+    // Close the small-screen menu after a choice, an outside click, or Escape.
+    const menu = document.querySelector('.menu');
+    document.addEventListener('click', (event) => {
+      if (!menu.contains(event.target) || event.target.closest('.menu a')) menu.open = false;
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+  </script>
 </body>
 </html>
